@@ -1,0 +1,6 @@
+export { Navbar } from './Navbar'
+export { Hero } from './Hero'
+export { HowItWorks } from './HowItWorks'
+export { LearningLevels } from './LearningLevels'
+export { Audience } from './Audience'
+export { Footer } from './Footer'

@@ -1,0 +1,42 @@
+/* Design tokens extracted from the Figma "Landing Page" frame */
+:root {
+  /* surfaces */
+  --color-bg: #faf6f0;
+  --color-surface: #fffdf9;
+  --color-surface-2: #f4ede4;
+  --color-surface-3: #ede4d8;
+  --color-chip: #e4d9ca;
+  --color-border: #d5c9ba;
+
+  /* brand */
+  --color-rust: #a83e25;
+  --color-rust-dark: #9e3a22;
+  --color-green: #43634c;
+  --color-olive: #64724b;
+  --color-olive-text: #55613e;
+  --color-sage: #2f6b43;
+
+  /* text */
+  --color-ink: #1f1c18;
+  --color-muted: #575049;
+
+  /* type */
+  --font-display: 'Playfair Display Variable', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Instrument Sans Variable', 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* layout */
+  --container: 1280px;
+  --gutter: 24px;
+  --header-h: 65px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --shadow-hover: 0 10px 24px -12px rgba(31, 28, 24, 0.25);
+}
